@@ -13,7 +13,7 @@ def links():
 
 
 def refs():
-    """Here we have refs to :py:obj:`links` and :func:`admonitions`."""
+    """Here we have refs to :py:obj:`links` and :func:`admonitions`, and with a tilde prefix: :py:obj:`~flavors_rst.links`."""
 
 
 def admonitions():

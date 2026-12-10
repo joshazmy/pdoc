@@ -284,9 +284,9 @@ def rst(contents: str, source_file: Path | None) -> str:
         else:
             return f"`{name}`"
 
-    # Code References: :obj:`foo` -> `foo`
+    # Code References: :obj:`foo` -> `foo`, :obj:`~foo.bar` -> `foo.bar`
     contents = re.sub(
-        r"(:py)?:(mod|func|data|const|class|meth|attr|exc|obj):`([^`]+)`",
+        r"(:py)?:(mod|func|data|const|class|meth|attr|exc|obj):`~?([^`]+)`",
         replace_reference,
         contents,
     )
