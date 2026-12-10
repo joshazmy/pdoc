@@ -238,7 +238,7 @@ def _numpy_seealso(content: str) -> str:
         else:
             funcstr, desc = item, ""
 
-        funclist = [f.strip() for f in funcstr.split(" ")]
+        funclist = re.split(r"[\s,]+", funcstr)
         funcs = ", ".join(f"`{f}`" for f in funclist if f)
         contents += f"{funcs}{desc}  \n"
     return contents
